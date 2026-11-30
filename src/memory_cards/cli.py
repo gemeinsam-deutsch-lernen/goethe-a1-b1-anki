@@ -31,7 +31,7 @@ PDFS = {
         "8860f7f0c916831b2365f66239a3ceba3be81ddba28e1224846ca8420807fe42",
     ),
 }
-LANG_CHOICES = ("ru", "uk")
+LANG_CHOICES = ("ru", "ua")
 KAIKKI_URL = "https://kaikki.org/dictionary/German/kaikki.org-dictionary-German.jsonl"
 TIMEOUT = 60  # seconds per socket operation
 

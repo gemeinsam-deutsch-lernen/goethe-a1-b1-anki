@@ -1,6 +1,6 @@
-# Goethe A1–B1 Anki decks (DE ↔ RU / UK)
+# Goethe A1–B1 Anki decks (DE ↔ RU / UA)
 
-**English** · [Deutsch](README.de.md) · [Українська](README.uk.md) · [Русский](README.ru.md)
+**English** · [Deutsch](README.de.md) · [Українська](README.ua.md) · [Русский](README.ru.md)
 
 Anki decks with the complete vocabulary of the official Goethe-Institut word lists
 ([Start Deutsch 1 / A1][a1], [Goethe-Zertifikat A2][a2], [Goethe-Zertifikat B1][b1]):
@@ -8,7 +8,7 @@ noun gender colours, plurals, genitive, verb forms, every official example sente
 translation and German audio.
 
 **⬇ [Download the latest release](https://github.com/gemeinsam-deutsch-lernen/goethe-a1-b1-anki/releases/latest)** —
-`Deutsch_Goethe_A1-B1_RU.apkg` (Russian) · `Deutsch_Goethe_A1-B1_UK.apkg` (Ukrainian).
+`Deutsch_Goethe_A1-B1_RU.apkg` (Russian) · `Deutsch_Goethe_A1-B1_UA.apkg` (Ukrainian).
 Import: Anki → File → Import.
 
 ## What is Anki?
@@ -29,7 +29,7 @@ Manual: <https://docs.ankiweb.net/>.
 ## Getting started
 
 1. Install Anki (see above).
-2. Download `Deutsch_Goethe_A1-B1_RU.apkg` or `Deutsch_Goethe_A1-B1_UK.apkg` from the
+2. Download `Deutsch_Goethe_A1-B1_RU.apkg` or `Deutsch_Goethe_A1-B1_UA.apkg` from the
    [latest release](https://github.com/gemeinsam-deutsch-lernen/goethe-a1-b1-anki/releases/latest).
 3. Open the file: double-click it on the desktop, or *File → Import* in Anki; on Android/iOS open it
    with AnkiDroid/AnkiMobile ([importing deck packages](https://docs.ankiweb.net/importing/packaged-decks.html)).
@@ -55,7 +55,7 @@ your review history is kept.
 |---|---|
 | ![der Bahnhof, front](docs/screenshots/de-ru-front.png) | ![der Tisch, back](docs/screenshots/noun-de-ru-back.png) |
 | **Translation → German (front)** | **Ukrainian deck (back)** |
-| ![вокзал, front](docs/screenshots/ru-de-front.png) | ![die Frage, back](docs/screenshots/uk-de-back.png) |
+| ![вокзал, front](docs/screenshots/ru-de-front.png) | ![die Frage, back](docs/screenshots/ua-de-back.png) |
 | **Verb forms, dark mode** | **Phone width, dark mode** |
 | ![fahren](docs/screenshots/verb-de-ru-back.png) | ![der Bahnhof, phone](docs/screenshots/mobile-ru-de-back.png) |
 
@@ -71,7 +71,7 @@ Two independent packages with the same German content:
 | Package | Deck | Translation |
 |---|---|---|
 | `dist/Deutsch_Goethe_A1-B1_RU.apkg` | `Deutsch Goethe A1–B1 (RU)` | Russian |
-| `dist/Deutsch_Goethe_A1-B1_UK.apkg` | `Deutsch Goethe A1–B1 (UK)` | Ukrainian |
+| `dist/Deutsch_Goethe_A1-B1_UA.apkg` | `Deutsch Goethe A1–B1 (UA)` | Ukrainian |
 
 They use different deck/model IDs and note GUIDs, so both can be imported side by side.
 Each deck has four sub-decks:
@@ -85,8 +85,8 @@ Each deck has four sub-decks:
 
 Every note has two cards:
 
-* **RU/UK → DE** — front: translated word + translations of all examples; back: German word, forms and the examples (DE + translation) with audio.
-* **DE → RU/UK** — front: German word + German examples with audio; back: forms, translated word, examples with translations.
+* **RU/UA → DE** — front: translated word + translations of all examples; back: German word, forms and the examples (DE + translation) with audio.
+* **DE → RU/UA** — front: German word + German examples with audio; back: forms, translated word, examples with translations.
 
 All official example sentences are included (merged across levels, duplicates removed).
 German audio (word and every example) is synthesised locally with [Piper](https://github.com/OHF-Voice/piper1-gpl)
@@ -102,12 +102,12 @@ Requires [uv](https://docs.astral.sh/uv/) (Python 3.12 is pinned in `.python-ver
 uv sync
 uv run mc download   # Goethe PDFs + kaikki.org German dump (~1.1 GB) into cache/
 uv run mc parse      # PDFs + Wiktionary forms -> data/entries.json, data/parse_report.json
-uv run mc batches --lang uk   # (only if translations are missing) -> data/translations/uk/todo/*.input.json
+uv run mc batches --lang ua   # (only if translations are missing) -> data/translations/ua/todo/*.input.json
 uv run mc validate --lang ru  # every entry has a word translation + one sentence per DE example
-uv run mc validate --lang uk
+uv run mc validate --lang ua
 uv run mc tts                 # Piper -> cache/audio/*.mp3 (idempotent, content-hashed file names)
 uv run mc build --lang ru     # -> dist/Deutsch_Goethe_A1-B1_RU.apkg
-uv run mc build --lang uk     # -> dist/Deutsch_Goethe_A1-B1_UK.apkg
+uv run mc build --lang ua     # -> dist/Deutsch_Goethe_A1-B1_UA.apkg
 uv run mc screenshots         # -> docs/screenshots/*.png (needs Chrome)
 uv run pytest
 ```
@@ -126,7 +126,7 @@ uv run pytest
    [kaikki.org](https://kaikki.org/dictionary/German/) extract: genitive, missing plurals,
    missing verb forms, auxiliary, and verb class (strong/irregular → `*`). Goethe data takes
    priority; disagreements are listed in `data/parse_report.json`.
-4. `data/translations/<lang>/` — Russian (`ru`) and Ukrainian (`uk`) translations
+4. `data/translations/<lang>/` — Russian (`ru`) and Ukrainian (`ua`) translations
    (see `GUIDELINES.md`), one JSON file per batch, keyed by entry id. Later batch files override
    earlier ones. They are machine-assisted and should be spot-checked. Adding a language:
    register it in `translations.LANGS` and `build_deck.LANG_CONFIG`, then `mc batches --lang <code>`.

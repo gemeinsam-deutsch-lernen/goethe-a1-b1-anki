@@ -12,6 +12,7 @@ from pathlib import Path
 
 import genanki
 
+from .translations import LANGS
 from .translations import load as load_translations
 from .tts import audio_name, speakable, word_text
 
@@ -34,12 +35,13 @@ def _subdeck(e: dict) -> str:
 
 def _tags(e: dict) -> list[str]:
     return ["goethe", *e["levels"], f'pos::{e["pos"]}'] + (["verb::strong"] if _subdeck(e) == "strong" else [])
-# Per target language: deck name, ID base and GUID namespace. Never change existing values:
-# Anki matches decks/models by ID and notes by GUID when re-importing.
+# Per target language: deck name, ID base and GUID namespace. Never change existing IDs or GUID
+# namespaces: Anki matches decks/models by ID and notes by GUID when re-importing.
 LANG_CONFIG = {
     "ru": {"deck": "Deutsch Goethe A1–B1 (RU)", "deck_base": 1_732_560_000,
            "model_base": 1_732_561_000, "guid_ns": "goethe-a1-b1"},
-    "uk": {"deck": "Deutsch Goethe A1–B1 (UK)", "deck_base": 1_732_570_000,
+    # guid_ns keeps the pre-rename "uk" suffix so existing UA notes keep matching on re-import.
+    "ua": {"deck": "Deutsch Goethe A1–B1 (UA)", "deck_base": 1_732_570_000,
            "model_base": 1_732_571_000, "guid_ns": "goethe-a1-b1-uk"},
 }
 LEVEL_ORDER = {"A1": 0, "A2": 1, "B1": 2}
@@ -101,8 +103,6 @@ def _localize(template: str, L: str) -> str:
 
 
 def _model(pos: str, lang: str) -> genanki.Model:
-    from .translations import LANGS
-
     L = LANGS[lang]["label"]
     title = {"noun": "Nomen", "verb": "Verben", "other": "Andere"}[pos]
     return genanki.Model(
@@ -239,6 +239,6 @@ def build_package(data: Path, cache: Path, dist: Path, voice: str, lang: str = "
     pkg = genanki.Package(list(decks.values()))
     pkg.media_files = sorted(str(p) for p in media)
     dist.mkdir(parents=True, exist_ok=True)
-    out = dist / f"Deutsch_Goethe_A1-B1_{lang.upper()}.apkg"
+    out = dist / f"Deutsch_Goethe_A1-B1_{LANGS[lang]['label']}.apkg"
     pkg.write_to_file(out)
     return out

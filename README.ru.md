@@ -1,6 +1,6 @@
-# Колоды Anki Goethe A1–B1 (DE ↔ RU / UK)
+# Колоды Anki Goethe A1–B1 (DE ↔ RU / UA)
 
-[English](README.md) · [Deutsch](README.de.md) · [Українська](README.uk.md) · **Русский**
+[English](README.md) · [Deutsch](README.de.md) · [Українська](README.ua.md) · **Русский**
 
 Колоды Anki со всей лексикой официальных списков слов Goethe-Institut
 ([Start Deutsch 1 / A1][a1], [Goethe-Zertifikat A2][a2], [Goethe-Zertifikat B1][b1]):
@@ -8,7 +8,7 @@
 с переводом и немецкой озвучкой.
 
 **⬇ [Скачать последнюю версию](https://github.com/gemeinsam-deutsch-lernen/goethe-a1-b1-anki/releases/latest)** —
-`Deutsch_Goethe_A1-B1_RU.apkg` (русский) · `Deutsch_Goethe_A1-B1_UK.apkg` (украинский).
+`Deutsch_Goethe_A1-B1_RU.apkg` (русский) · `Deutsch_Goethe_A1-B1_UA.apkg` (украинский).
 Импорт: Anki → Файл → Импорт.
 
 ## Что такое Anki?
@@ -30,7 +30,7 @@
 ## Как начать
 
 1. Установите Anki (см. выше).
-2. Скачайте `Deutsch_Goethe_A1-B1_RU.apkg` или `Deutsch_Goethe_A1-B1_UK.apkg` из
+2. Скачайте `Deutsch_Goethe_A1-B1_RU.apkg` или `Deutsch_Goethe_A1-B1_UA.apkg` из
    [последней версии](https://github.com/gemeinsam-deutsch-lernen/goethe-a1-b1-anki/releases/latest).
 3. Откройте файл: двойным щелчком на компьютере или через *Файл → Импорт* в Anki; на Android/iOS —
    в AnkiDroid/AnkiMobile ([импорт колод](https://docs.ankiweb.net/importing/packaged-decks.html)).
@@ -55,7 +55,7 @@
 |---|---|
 | ![der Bahnhof, лицевая сторона](docs/screenshots/de-ru-front.png) | ![der Tisch, оборот](docs/screenshots/noun-de-ru-back.png) |
 | **Перевод → немецкий (лицевая сторона)** | **Украинская колода (оборот)** |
-| ![вокзал, лицевая сторона](docs/screenshots/ru-de-front.png) | ![die Frage, оборот](docs/screenshots/uk-de-back.png) |
+| ![вокзал, лицевая сторона](docs/screenshots/ru-de-front.png) | ![die Frage, оборот](docs/screenshots/ua-de-back.png) |
 | **Формы глагола, тёмная тема** | **Телефон, тёмная тема** |
 | ![fahren](docs/screenshots/verb-de-ru-back.png) | ![der Bahnhof, телефон](docs/screenshots/mobile-ru-de-back.png) |
 
@@ -66,7 +66,7 @@
 | Файл | Колода | Перевод |
 |---|---|---|
 | `Deutsch_Goethe_A1-B1_RU.apkg` | `Deutsch Goethe A1–B1 (RU)` | русский |
-| `Deutsch_Goethe_A1-B1_UK.apkg` | `Deutsch Goethe A1–B1 (UK)` | украинский |
+| `Deutsch_Goethe_A1-B1_UA.apkg` | `Deutsch Goethe A1–B1 (UA)` | украинский |
 
 Немецкое содержимое у обеих колод одинаковое, их можно использовать одновременно. В каждой четыре подколоды:
 

@@ -1,6 +1,6 @@
-# Goethe A1–B1 Anki-Decks (DE ↔ RU / UK)
+# Goethe A1–B1 Anki-Decks (DE ↔ RU / UA)
 
-[English](README.md) · **Deutsch** · [Українська](README.uk.md) · [Русский](README.ru.md)
+[English](README.md) · **Deutsch** · [Українська](README.ua.md) · [Русский](README.ru.md)
 
 Anki-Decks mit dem vollständigen Wortschatz der offiziellen Wortlisten des Goethe-Instituts
 ([Start Deutsch 1 / A1][a1], [Goethe-Zertifikat A2][a2], [Goethe-Zertifikat B1][b1]):
@@ -8,7 +8,7 @@ Genusfarben, Plural, Genitiv, Verbformen und alle offiziellen Beispielsätze mit
 und deutscher Audioaufnahme. Übersetzungssprachen: Russisch und Ukrainisch.
 
 **⬇ [Neueste Version herunterladen](https://github.com/gemeinsam-deutsch-lernen/goethe-a1-b1-anki/releases/latest)** —
-`Deutsch_Goethe_A1-B1_RU.apkg` (Russisch) · `Deutsch_Goethe_A1-B1_UK.apkg` (Ukrainisch).
+`Deutsch_Goethe_A1-B1_RU.apkg` (Russisch) · `Deutsch_Goethe_A1-B1_UA.apkg` (Ukrainisch).
 Import: Anki → Datei → Importieren.
 
 ## Was ist Anki?
@@ -30,7 +30,7 @@ Handbuch: <https://docs.ankiweb.net/>.
 ## Erste Schritte
 
 1. Anki installieren (siehe oben).
-2. `Deutsch_Goethe_A1-B1_RU.apkg` oder `Deutsch_Goethe_A1-B1_UK.apkg` aus der
+2. `Deutsch_Goethe_A1-B1_RU.apkg` oder `Deutsch_Goethe_A1-B1_UA.apkg` aus der
    [neuesten Version](https://github.com/gemeinsam-deutsch-lernen/goethe-a1-b1-anki/releases/latest) herunterladen.
 3. Datei öffnen: am Computer doppelklicken oder in Anki *Datei → Importieren*; unter Android/iOS mit
    AnkiDroid/AnkiMobile öffnen ([Decks importieren](https://docs.ankiweb.net/importing/packaged-decks.html)).
@@ -55,7 +55,7 @@ werden: Der Lernfortschritt bleibt erhalten.
 |---|---|
 | ![der Bahnhof, Vorderseite](docs/screenshots/de-ru-front.png) | ![der Tisch, Rückseite](docs/screenshots/noun-de-ru-back.png) |
 | **Übersetzung → Deutsch (Vorderseite)** | **Ukrainisches Deck (Rückseite)** |
-| ![вокзал, Vorderseite](docs/screenshots/ru-de-front.png) | ![die Frage, Rückseite](docs/screenshots/uk-de-back.png) |
+| ![вокзал, Vorderseite](docs/screenshots/ru-de-front.png) | ![die Frage, Rückseite](docs/screenshots/ua-de-back.png) |
 | **Verbformen, dunkler Modus** | **Smartphone, dunkler Modus** |
 | ![fahren](docs/screenshots/verb-de-ru-back.png) | ![der Bahnhof, Smartphone](docs/screenshots/mobile-ru-de-back.png) |
 
@@ -66,7 +66,7 @@ Die ▶-Schaltflächen spielen das Wort und jeden Beispielsatz auf Deutsch ab.
 | Datei | Deck | Übersetzung |
 |---|---|---|
 | `Deutsch_Goethe_A1-B1_RU.apkg` | `Deutsch Goethe A1–B1 (RU)` | Russisch |
-| `Deutsch_Goethe_A1-B1_UK.apkg` | `Deutsch Goethe A1–B1 (UK)` | Ukrainisch |
+| `Deutsch_Goethe_A1-B1_UA.apkg` | `Deutsch Goethe A1–B1 (UA)` | Ukrainisch |
 
 Beide Decks haben denselben deutschen Inhalt und können parallel verwendet werden. Jedes Deck hat vier Unterstapel:
 

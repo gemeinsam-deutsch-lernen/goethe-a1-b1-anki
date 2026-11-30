@@ -1,6 +1,6 @@
-# Translation guidelines (DE → RU / UK)
+# Translation guidelines (DE → RU / UA)
 
-Translations live in one directory per language: `ru/`, `uk/`.
+Translations live in one directory per language: `ru/`, `ua/`.
 Translators receive `<lang>/todo/batch_NNN.input.json` and write `<lang>/batch_NNN.json`.
 
 ## Input item
@@ -16,7 +16,7 @@ Use it to disambiguate, but **translate from the German**, never from the Russia
 Keys are the language code and `<code>_examples`:
 ```json
 {"id": "noun:abfahrt:die", "ru": "отъезд, отправление", "ru_examples": ["Перед отъездом я позвоню.", "..."]}
-{"id": "noun:abfahrt:die", "uk": "від'їзд, відправлення", "uk_examples": ["Перед від'їздом я подзвоню.", "..."]}
+{"id": "noun:abfahrt:die", "ua": "від'їзд, відправлення", "ua_examples": ["Перед від'їздом я подзвоню.", "..."]}
 ```
 
 ## Rules (all languages)
@@ -32,7 +32,7 @@ Keys are the language code and `<code>_examples`:
   - Prefixes/stems (`Haupt-`, `irgend-`, `all-`) — describe the meaning briefly
     (`"главный, основной (в сложных словах)"`).
   - Regional words (marked `(A)`, `(CH)`, `(D)` in `de`): translate normally and append the
-    country note: RU `(австр.)`, `(швейц.)`, `(герм.)`; UK `(австр.)`, `(швейц.)`, `(нім.)`.
+    country note: RU `(австр.)`, `(швейц.)`, `(герм.)`; UA `(австр.)`, `(швейц.)`, `(нім.)`.
 - Example translations: natural, idiomatic, faithful to the meaning; keep dialogue dashes (`–`),
   names and numbers; keep the register (du → ты/ти, Sie → вы/ви).
 - Output valid JSON (UTF-8, no comments, no trailing commas). Use «» for quotes inside the

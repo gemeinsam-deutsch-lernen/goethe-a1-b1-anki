@@ -16,7 +16,7 @@ from pathlib import Path
 
 LANGS = {
     "ru": {"name": "Russian", "label": "RU", "script": re.compile(r"[А-Яа-яЁё]")},
-    "uk": {"name": "Ukrainian", "label": "UK", "script": re.compile(r"[А-Яа-яЄєІіЇїҐґ']")},
+    "ua": {"name": "Ukrainian", "label": "UA", "script": re.compile(r"[А-Яа-яЄєІіЇїҐґ']")},
 }
 
 
@@ -104,7 +104,7 @@ def validate(entries_path: Path, trans_root: Path, lang: str) -> list[str]:
         for s in rx:
             if not s or not script.search(s):
                 problems.append(f'bad-ex    {e["id"]}: {s!r}')
-        if lang == "uk" and re.search(r"[ЫыЭэЁёЪъ]", t.get(lang, "") + " ".join(rx)):
+        if lang == "ua" and re.search(r"[ЫыЭэЁёЪъ]", t.get(lang, "") + " ".join(rx)):
             problems.append(f'russian?  {e["id"]}: contains Ы/Э/Ё/Ъ')
     ids = {e["id"] for e in entries}
     problems += [f"stale     {i}: not in entries.json" for i in sorted(set(tr) - ids)]

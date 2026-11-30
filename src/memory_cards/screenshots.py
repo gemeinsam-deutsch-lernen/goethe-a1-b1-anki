@@ -35,7 +35,7 @@ SHOTS = [
     ("noun-de-ru-back.png", "noun:tisch:der", "ru", "de_back", False, 560),
     ("verb-de-ru-back.png", "verb:fahren", "ru", "de_back", True, 560),
     ("ru-de-front.png", "noun:bahnhof:der", "ru", "tr_front", False, 560),
-    ("uk-de-back.png", "noun:frage:die", "uk", "tr_back", False, 560),
+    ("ua-de-back.png", "noun:frage:die", "ua", "tr_back", False, 560),
     ("de-ru-front.png", "noun:bahnhof:der", "ru", "de_front", False, 560),
     ("mobile-ru-de-back.png", "noun:bahnhof:der", "ru", "tr_back", True, 390),
 ]
